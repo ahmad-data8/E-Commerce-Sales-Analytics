@@ -1,0 +1,501 @@
+Order_ID,Customer_ID,Product,Quantity,Order_Date,Location,Price,Category,Total_Sales
+1000,5117,Blender,2,2025-09-22,Sargodha,60,Home Appliances,120
+1001,5133,T-Shirt,2,2025-10-18,Sargodha,25,Clothing,50
+1002,5165,Laptop,2,2025-03-27,Sargodha,1200,Electronics,2400
+1003,5069,Laptop,3,2025-03-11,Sargodha,1200,Electronics,3600
+1004,5007,Headphones,2,2025-01-24,Islamabad,150,Electronics,300
+1005,5038,Blender,3,2025-11-11,Karachi,60,Home Appliances,180
+1006,5018,T-Shirt,3,2025-06-05,Islamabad,25,Clothing,75
+1007,5012,T-Shirt,4,2025-07-20,Islamabad,25,Clothing,100
+1008,5002,Jeans,3,2025-01-11,Sargodha,50,Clothing,150
+1009,5117,Jeans,3,2025-02-06,Sargodha,50,Clothing,150
+1010,5129,Headphones,4,2025-11-06,Faisalabad,150,Electronics,600
+1011,5173,Blender,2,2025-06-10,Sargodha,60,Home Appliances,120
+1012,5013,Headphones,1,2025-05-11,Faisalabad,150,Electronics,150
+1013,5013,Jeans,2,2025-02-01,Sargodha,50,Clothing,100
+1014,5002,Smartphone,1,2025-03-20,Karachi,800,Electronics,800
+1015,5014,Smartphone,2,2025-06-13,Lahore,800,Electronics,1600
+1016,5185,Jeans,4,2025-02-28,Karachi,50,Clothing,200
+1017,5060,Running Shoes,3,2025-12-15,Faisalabad,100,Clothing,300
+1018,5008,Headphones,1,2025-11-06,Faisalabad,150,Electronics,150
+1019,5115,Blender,4,2025-06-23,Sargodha,60,Home Appliances,240
+1020,5038,Headphones,4,2025-03-15,Karachi,150,Electronics,600
+1021,5004,Jeans,4,2025-07-27,Sargodha,50,Clothing,200
+1022,5168,Blender,3,2025-03-13,,60,Home Appliances,180
+1023,5022,Blender,4,2025-11-18,Islamabad,60,Home Appliances,240
+1024,5172,Laptop,3,2025-02-11,Lahore,1200,Electronics,3600
+1025,5128,Blender,3,2025-03-09,Sargodha,60,Home Appliances,180
+1026,5085,Laptop,2,2025-02-08,Karachi,1200,Electronics,2400
+1027,5089,T-Shirt,3,2025-05-23,Islamabad,25,Clothing,75
+1028,5031,T-Shirt,3,2025-08-27,Faisalabad,25,Clothing,75
+1029,5022,Smartphone,1,2025-09-20,Faisalabad,800,Electronics,800
+1030,5169,Jeans,3,2025-05-20,Sargodha,50,Clothing,150
+1031,5148,Blender,3,2025-12-24,Faisalabad,60,Home Appliances,180
+1032,5187,T-Shirt,4,2025-12-08,Islamabad,25,Clothing,100
+1033,5105,Jeans,4,2025-08-31,Faisalabad,50,Clothing,200
+1034,5092,Jeans,4,2025-01-24,Faisalabad,50,Clothing,200
+1035,5165,Jeans,2,2025-05-30,Islamabad,50,Clothing,100
+1036,5051,Blender,3,2025-12-27,Islamabad,60,Home Appliances,180
+1037,5033,Blender,2,2025-12-06,Karachi,60,Home Appliances,120
+1038,5116,Coffee Maker,3,2025-07-15,Karachi,80,Home Appliances,240
+1039,5061,Jeans,2,2025-08-08,Islamabad,50,Clothing,100
+1040,5191,Running Shoes,1,2025-03-11,Islamabad,100,Clothing,100
+1041,5176,Jeans,1,2025-08-10,Lahore,50,Clothing,50
+1042,5196,T-Shirt,1,2025-04-17,Karachi,25,Clothing,25
+1043,5036,Coffee Maker,3,2025-10-22,Faisalabad,80,Home Appliances,240
+1044,5005,Laptop,1,2025-01-24,Lahore,1200,Electronics,1200
+1045,5024,Blender,4,2025-02-07,Faisalabad,60,Home Appliances,240
+1046,5080,Jeans,2,2025-11-17,Lahore,50,Clothing,100
+1047,5060,Headphones,3,2025-08-29,Faisalabad,150,Electronics,450
+1048,5053,Blender,3,2025-02-28,Karachi,60,Home Appliances,180
+1049,5156,Coffee Maker,4,2025-11-24,Faisalabad,80,Home Appliances,320
+1050,5093,Laptop,1,2025-09-14,Lahore,1200,Electronics,1200
+1051,5066,Blender,2,2025-10-13,Islamabad,60,Home Appliances,120
+1052,5176,Running Shoes,1,2025-12-08,Faisalabad,100,Clothing,100
+1053,5099,Headphones,4,2025-03-25,Faisalabad,150,Electronics,600
+1054,5026,Jeans,2,2025-07-22,Lahore,50,Clothing,100
+1055,5121,Headphones,4,2025-03-29,Karachi,150,Electronics,600
+1056,5087,Blender,3,2025-09-14,Islamabad,60,Home Appliances,180
+1057,5031,Running Shoes,1,2025-07-22,Sargodha,100,Clothing,100
+1058,5177,Blender,3,2025-03-18,Sargodha,60,Home Appliances,180
+1059,5167,T-Shirt,3,2025-09-13,Karachi,25,Clothing,75
+1060,5112,Headphones,3,2025-05-25,Lahore,150,Electronics,450
+1061,5190,Blender,3,2025-05-20,Karachi,60,Home Appliances,180
+1062,5159,Smartphone,2,2025-01-08,Islamabad,800,Electronics,1600
+1063,5199,Blender,4,2025-03-26,Islamabad,60,Home Appliances,240
+1064,5021,Jeans,1,2025-02-14,Sargodha,50,Clothing,50
+1065,5067,Laptop,2,2025-08-12,Karachi,1200,Electronics,2400
+1066,5120,Blender,4,2025-05-06,Islamabad,60,Home Appliances,240
+1067,5115,Laptop,2,2025-09-24,Karachi,1200,Electronics,2400
+1068,5083,Smartphone,3,2025-02-09,Islamabad,800,Electronics,2400
+1069,5100,Smartphone,3,2025-08-16,Lahore,800,Electronics,2400
+1070,5064,Laptop,4,2025-07-16,Sargodha,1200,Electronics,4800
+1071,5121,Smartphone,2,2025-07-12,,800,Electronics,1600
+1072,5009,T-Shirt,2,2025-11-04,Sargodha,25,Clothing,50
+1073,5128,Blender,4,2025-05-30,Islamabad,60,Home Appliances,240
+1074,5057,Laptop,3,2025-05-15,Lahore,1200,Electronics,3600
+1075,5144,Headphones,4,2025-08-23,Karachi,150,Electronics,600
+1076,5173,Blender,4,2025-07-07,Karachi,60,Home Appliances,240
+1077,5187,Running Shoes,4,2025-02-04,Lahore,100,Clothing,400
+1078,5162,Blender,2,2025-05-23,Faisalabad,60,Home Appliances,120
+1079,5198,Jeans,4,2025-08-23,Islamabad,50,Clothing,200
+1080,5091,Headphones,4,2025-01-27,Islamabad,150,Electronics,600
+1081,5043,Smartphone,1,2025-04-19,Sargodha,800,Electronics,800
+1082,5061,Laptop,3,2025-03-31,Karachi,1200,Electronics,3600
+1083,5026,Smartphone,1,2025-01-07,Lahore,800,Electronics,800
+1084,5100,Headphones,3,2025-12-19,Faisalabad,150,Electronics,450
+1085,5191,Smartphone,4,2025-12-09,Sargodha,800,Electronics,3200
+1086,5036,Jeans,2,2025-04-12,Faisalabad,50,Clothing,100
+1087,5066,T-Shirt,3,2025-08-08,Lahore,25,Clothing,75
+1088,5106,Coffee Maker,2,2025-06-20,Sargodha,80,Home Appliances,160
+1089,5186,Headphones,1,2025-07-22,Sargodha,150,Electronics,150
+1090,5058,Running Shoes,3,2025-09-13,Faisalabad,100,Clothing,300
+1091,5004,Running Shoes,1,2025-04-22,Lahore,100,Clothing,100
+1092,5169,Smartphone,1,2025-04-28,Sargodha,800,Electronics,800
+1093,5174,Coffee Maker,1,2025-10-20,Karachi,80,Home Appliances,80
+1094,5020,Smartphone,1,2025-07-05,Faisalabad,800,Electronics,800
+1095,5188,Headphones,3,2025-09-10,Faisalabad,150,Electronics,450
+1096,5178,T-Shirt,3,2025-09-26,Islamabad,25,Clothing,75
+1097,5010,Laptop,2,2025-11-24,Faisalabad,1200,Electronics,2400
+1098,5049,Running Shoes,3,2025-04-05,Lahore,100,Clothing,300
+1099,5030,T-Shirt,3,2025-10-26,Lahore,25,Clothing,75
+1100,5104,Laptop,4,2025-12-20,Karachi,1200,Electronics,4800
+1101,5026,Blender,3,2025-06-21,Sargodha,60,Home Appliances,180
+1102,5178,T-Shirt,2,2025-05-12,Faisalabad,25,Clothing,50
+1103,5050,Blender,1,2025-09-17,Islamabad,60,Home Appliances,60
+1104,5195,T-Shirt,4,2025-12-14,Faisalabad,25,Clothing,100
+1105,5136,Running Shoes,2,2025-05-17,Islamabad,100,Clothing,200
+1106,5188,Laptop,2,2025-02-24,Karachi,1200,Electronics,2400
+1107,5018,Blender,2,2025-09-24,Sargodha,60,Home Appliances,120
+1108,5127,Headphones,2,2025-11-13,Islamabad,150,Electronics,300
+1109,5063,Running Shoes,1,2025-12-27,,100,Clothing,100
+1110,5132,Jeans,1,2025-04-25,Lahore,50,Clothing,50
+1111,5121,Jeans,1,2025-04-02,Karachi,50,Clothing,50
+1112,5127,Coffee Maker,4,2025-04-29,Faisalabad,80,Home Appliances,320
+1113,5168,Blender,3,2025-04-22,Sargodha,60,Home Appliances,180
+1114,5197,Laptop,4,2025-05-01,Sargodha,1200,Electronics,4800
+1115,5047,T-Shirt,4,2025-02-03,Sargodha,25,Clothing,100
+1116,5107,Headphones,4,2025-12-16,Karachi,150,Electronics,600
+1117,5056,Laptop,4,2025-04-27,Karachi,1200,Electronics,4800
+1118,5075,Smartphone,3,2025-08-14,Lahore,800,Electronics,2400
+1119,5146,Blender,2,2025-04-19,Faisalabad,60,Home Appliances,120
+1120,5055,Coffee Maker,2,2025-01-02,Islamabad,80,Home Appliances,160
+1121,5133,Smartphone,3,2025-10-15,Karachi,800,Electronics,2400
+1122,5152,Coffee Maker,4,2025-03-05,Islamabad,80,Home Appliances,320
+1123,5114,Jeans,3,2025-11-26,Lahore,50,Clothing,150
+1124,5044,Jeans,2,2025-04-30,Islamabad,50,Clothing,100
+1125,5193,Coffee Maker,1,2025-03-21,Islamabad,80,Home Appliances,80
+1126,5102,Coffee Maker,1,2025-05-03,,80,Home Appliances,80
+1127,5159,Coffee Maker,4,2025-12-27,Lahore,80,Home Appliances,320
+1128,5175,Laptop,1,2025-08-15,Sargodha,1200,Electronics,1200
+1129,5061,Coffee Maker,2,2025-03-30,Islamabad,80,Home Appliances,160
+1130,5049,Smartphone,1,2025-01-21,Islamabad,800,Electronics,800
+1131,5023,Jeans,3,2025-10-04,Sargodha,50,Clothing,150
+1132,5058,Laptop,3,2025-05-17,Karachi,1200,Electronics,3600
+1133,5021,Running Shoes,3,2025-03-25,Faisalabad,100,Clothing,300
+1134,5055,T-Shirt,1,2025-04-15,Lahore,25,Clothing,25
+1135,5042,Smartphone,4,2025-11-02,Sargodha,800,Electronics,3200
+1136,5031,Smartphone,4,2025-12-28,Sargodha,800,Electronics,3200
+1137,5137,Blender,4,2025-05-13,,60,Home Appliances,240
+1138,5021,Laptop,1,2025-02-06,Lahore,1200,Electronics,1200
+1139,5001,Coffee Maker,2,2025-11-05,Karachi,80,Home Appliances,160
+1140,5034,Blender,2,2025-09-21,Faisalabad,60,Home Appliances,120
+1141,5080,Headphones,2,2025-06-08,Sargodha,150,Electronics,300
+1142,5040,Blender,3,2025-07-14,Faisalabad,60,Home Appliances,180
+1143,5016,Jeans,4,2025-04-01,,50,Clothing,200
+1144,5056,Headphones,4,2025-03-19,Faisalabad,150,Electronics,600
+1145,5009,Coffee Maker,2,2025-11-20,Lahore,80,Home Appliances,160
+1146,5094,Blender,4,2025-12-01,Karachi,60,Home Appliances,240
+1147,5120,Coffee Maker,4,2025-06-01,Islamabad,80,Home Appliances,320
+1148,5050,Headphones,2,2025-12-08,Islamabad,150,Electronics,300
+1149,5017,Laptop,4,2025-04-04,Faisalabad,1200,Electronics,4800
+1150,5013,Coffee Maker,2,2025-04-16,Faisalabad,80,Home Appliances,160
+1151,5077,Coffee Maker,2,2025-10-20,Sargodha,80,Home Appliances,160
+1152,5129,T-Shirt,3,2025-10-04,Karachi,25,Clothing,75
+1153,5184,Laptop,3,2025-03-03,Karachi,1200,Electronics,3600
+1154,5064,T-Shirt,1,2025-03-27,Karachi,25,Clothing,25
+1155,5031,Coffee Maker,3,2025-05-31,Sargodha,80,Home Appliances,240
+1156,5038,Blender,3,2025-10-15,Lahore,60,Home Appliances,180
+1157,5069,Coffee Maker,4,2025-03-01,Faisalabad,80,Home Appliances,320
+1158,5118,Headphones,4,2025-12-19,Karachi,150,Electronics,600
+1159,5011,Smartphone,2,2025-04-09,Islamabad,800,Electronics,1600
+1160,5175,Smartphone,3,2025-06-17,Karachi,800,Electronics,2400
+1161,5159,Blender,4,2025-06-26,Karachi,60,Home Appliances,240
+1162,5006,Jeans,3,2025-12-08,Islamabad,50,Clothing,150
+1163,5057,Smartphone,4,2025-10-14,Lahore,800,Electronics,3200
+1164,5036,Laptop,4,2025-09-14,Islamabad,1200,Electronics,4800
+1165,5019,Running Shoes,2,2025-02-28,Karachi,100,Clothing,200
+1166,5057,Smartphone,2,2025-07-05,Faisalabad,800,Electronics,1600
+1167,5179,Blender,3,2025-05-30,Karachi,60,Home Appliances,180
+1168,5200,Jeans,4,2025-07-31,Karachi,50,Clothing,200
+1169,5033,Running Shoes,4,2025-08-31,Lahore,100,Clothing,400
+1170,5083,Smartphone,2,2025-05-20,Sargodha,800,Electronics,1600
+1171,5188,Running Shoes,3,2025-05-20,Sargodha,100,Clothing,300
+1172,5183,Laptop,1,2025-01-16,Faisalabad,1200,Electronics,1200
+1173,5116,Jeans,4,2025-11-25,Karachi,50,Clothing,200
+1174,5154,Jeans,3,2025-11-08,Islamabad,50,Clothing,150
+1175,5090,Jeans,3,2025-11-28,Faisalabad,50,Clothing,150
+1176,5022,Blender,2,2025-07-16,Sargodha,60,Home Appliances,120
+1177,5069,Smartphone,1,2025-12-15,Lahore,800,Electronics,800
+1178,5075,Blender,3,2025-09-26,Islamabad,60,Home Appliances,180
+1179,5183,Coffee Maker,3,2025-09-22,Sargodha,80,Home Appliances,240
+1180,5045,Blender,3,2025-05-09,Karachi,60,Home Appliances,180
+1181,5189,Blender,3,2025-05-09,Islamabad,60,Home Appliances,180
+1182,5010,Laptop,4,2025-07-08,Faisalabad,1200,Electronics,4800
+1183,5014,Blender,1,2025-08-22,Lahore,60,Home Appliances,60
+1184,5107,Headphones,2,2025-08-14,Faisalabad,150,Electronics,300
+1185,5047,Running Shoes,2,2025-04-21,Sargodha,100,Clothing,200
+1186,5151,Jeans,2,2025-08-17,Sargodha,50,Clothing,100
+1187,5024,Coffee Maker,2,2025-01-13,Islamabad,80,Home Appliances,160
+1188,5076,Running Shoes,1,2025-02-10,Islamabad,100,Clothing,100
+1189,5041,Smartphone,4,2025-11-24,Karachi,800,Electronics,3200
+1190,5111,Running Shoes,3,2025-12-18,,100,Clothing,300
+1191,5078,Coffee Maker,2,2025-11-07,Islamabad,80,Home Appliances,160
+1192,5191,Running Shoes,2,2025-07-05,Islamabad,100,Clothing,200
+1193,5021,T-Shirt,1,2025-06-06,Islamabad,25,Clothing,25
+1194,5180,Jeans,2,2025-08-01,,50,Clothing,100
+1195,5112,T-Shirt,2,2025-09-03,Faisalabad,25,Clothing,50
+1196,5112,Blender,1,2025-10-07,Lahore,60,Home Appliances,60
+1197,5021,Running Shoes,3,2025-02-14,Faisalabad,100,Clothing,300
+1198,5043,Coffee Maker,1,2025-03-16,Islamabad,80,Home Appliances,80
+1199,5182,Smartphone,4,2025-02-08,Lahore,800,Electronics,3200
+1200,5189,Headphones,2,2025-04-04,Islamabad,150,Electronics,300
+1201,5161,T-Shirt,3,2025-10-22,Faisalabad,25,Clothing,75
+1202,5116,Laptop,1,2025-10-24,Faisalabad,1200,Electronics,1200
+1203,5066,Smartphone,4,2025-06-20,Sargodha,800,Electronics,3200
+1204,5190,Running Shoes,2,2025-02-05,Sargodha,100,Clothing,200
+1205,5105,Smartphone,3,2025-07-10,Sargodha,800,Electronics,2400
+1206,5144,Coffee Maker,3,2025-02-14,Lahore,80,Home Appliances,240
+1207,5122,Headphones,3,2025-11-02,,150,Electronics,450
+1208,5110,Running Shoes,2,2025-03-19,Islamabad,100,Clothing,200
+1209,5026,T-Shirt,4,2025-02-10,Faisalabad,25,Clothing,100
+1210,5129,Smartphone,2,2025-04-23,Lahore,800,Electronics,1600
+1211,5024,Smartphone,3,2025-02-14,Islamabad,800,Electronics,2400
+1212,5101,Coffee Maker,2,2025-11-14,Karachi,80,Home Appliances,160
+1213,5186,Coffee Maker,1,2025-08-31,Sargodha,80,Home Appliances,80
+1214,5018,T-Shirt,1,2025-10-31,Karachi,25,Clothing,25
+1215,5140,Blender,2,2025-03-14,Faisalabad,60,Home Appliances,120
+1216,5166,Running Shoes,1,2025-03-25,Islamabad,100,Clothing,100
+1217,5044,Laptop,2,2025-05-12,Sargodha,1200,Electronics,2400
+1218,5175,T-Shirt,2,2025-01-27,Faisalabad,25,Clothing,50
+1219,5179,Coffee Maker,2,2025-04-04,Faisalabad,80,Home Appliances,160
+1220,5141,Jeans,3,2025-02-27,Faisalabad,50,Clothing,150
+1221,5092,Running Shoes,3,2025-08-15,Sargodha,100,Clothing,300
+1222,5043,Running Shoes,1,2025-02-10,Karachi,100,Clothing,100
+1223,5100,Jeans,2,2025-12-26,Karachi,50,Clothing,100
+1224,5046,Headphones,1,2025-11-06,Faisalabad,150,Electronics,150
+1225,5104,Running Shoes,1,2025-11-08,Sargodha,100,Clothing,100
+1226,5009,Running Shoes,2,2025-04-21,Lahore,100,Clothing,200
+1227,5071,Headphones,2,2025-05-27,Sargodha,150,Electronics,300
+1228,5166,T-Shirt,4,2025-04-30,Karachi,25,Clothing,100
+1229,5020,Smartphone,1,2025-08-20,Sargodha,800,Electronics,800
+1230,5040,Headphones,1,2025-03-27,Lahore,150,Electronics,150
+1231,5190,Jeans,1,2025-01-08,Sargodha,50,Clothing,50
+1232,5063,Smartphone,4,2025-02-17,Karachi,800,Electronics,3200
+1233,5190,Coffee Maker,4,2025-10-01,Lahore,80,Home Appliances,320
+1234,5162,Laptop,3,2025-12-26,Karachi,1200,Electronics,3600
+1235,5076,Running Shoes,4,2025-01-18,Sargodha,100,Clothing,400
+1236,5191,Smartphone,4,2025-12-15,Sargodha,800,Electronics,3200
+1237,5060,Running Shoes,4,2025-11-21,Sargodha,100,Clothing,400
+1238,5013,Jeans,1,2025-04-04,Lahore,50,Clothing,50
+1239,5183,Coffee Maker,2,2025-02-02,Sargodha,80,Home Appliances,160
+1240,5017,Headphones,4,2025-05-27,Islamabad,150,Electronics,600
+1241,5106,Headphones,2,2025-07-30,Sargodha,150,Electronics,300
+1242,5148,Headphones,1,2025-06-13,Lahore,150,Electronics,150
+1243,5074,Laptop,3,2025-06-01,Islamabad,1200,Electronics,3600
+1244,5025,Coffee Maker,4,2025-10-27,Sargodha,80,Home Appliances,320
+1245,5016,Blender,3,2025-11-14,Karachi,60,Home Appliances,180
+1246,5151,Laptop,4,2025-12-16,Lahore,1200,Electronics,4800
+1247,5200,Jeans,1,2025-01-28,Sargodha,50,Clothing,50
+1248,5110,Smartphone,3,2025-06-26,Lahore,800,Electronics,2400
+1249,5137,Running Shoes,4,2025-08-02,Karachi,100,Clothing,400
+1250,5109,Running Shoes,3,2025-02-02,Islamabad,100,Clothing,300
+1251,5017,Laptop,3,2025-12-20,Lahore,1200,Electronics,3600
+1252,5023,Smartphone,1,2025-05-31,,800,Electronics,800
+1253,5198,Smartphone,1,2025-05-23,Sargodha,800,Electronics,800
+1254,5007,T-Shirt,2,2025-02-10,Faisalabad,25,Clothing,50
+1255,5006,Running Shoes,3,2025-11-28,Karachi,100,Clothing,300
+1256,5177,Jeans,2,2025-03-02,Karachi,50,Clothing,100
+1257,5158,Smartphone,3,2025-05-05,Islamabad,800,Electronics,2400
+1258,5089,Smartphone,1,2025-03-10,Islamabad,800,Electronics,800
+1259,5176,Jeans,3,2025-04-02,Faisalabad,50,Clothing,150
+1260,5188,Smartphone,2,2025-08-14,Lahore,800,Electronics,1600
+1261,5147,Running Shoes,4,2025-03-24,Faisalabad,100,Clothing,400
+1262,5081,Blender,2,2025-11-24,Sargodha,60,Home Appliances,120
+1263,5161,Headphones,2,2025-04-12,Sargodha,150,Electronics,300
+1264,5130,Running Shoes,3,2025-04-20,Sargodha,100,Clothing,300
+1265,5064,T-Shirt,4,2025-02-21,Lahore,25,Clothing,100
+1266,5070,Smartphone,2,2025-02-15,Faisalabad,800,Electronics,1600
+1267,5194,Laptop,2,2025-04-30,Lahore,1200,Electronics,2400
+1268,5088,Laptop,3,2025-12-22,Faisalabad,1200,Electronics,3600
+1269,5072,Smartphone,1,2025-01-08,Faisalabad,800,Electronics,800
+1270,5040,Laptop,3,2025-08-30,Faisalabad,1200,Electronics,3600
+1271,5131,T-Shirt,4,2025-10-23,Lahore,25,Clothing,100
+1272,5071,Blender,2,2025-08-13,Islamabad,60,Home Appliances,120
+1273,5045,Smartphone,1,2025-08-09,Karachi,800,Electronics,800
+1274,5040,Headphones,3,2025-04-03,Lahore,150,Electronics,450
+1275,5091,Smartphone,4,2025-11-28,Karachi,800,Electronics,3200
+1276,5185,Smartphone,3,2025-12-27,Sargodha,800,Electronics,2400
+1277,5071,Coffee Maker,3,2025-02-07,Islamabad,80,Home Appliances,240
+1278,5144,Smartphone,3,2025-05-24,Faisalabad,800,Electronics,2400
+1279,5010,Smartphone,3,2025-11-18,Karachi,800,Electronics,2400
+1280,5129,Blender,4,2025-02-11,Faisalabad,60,Home Appliances,240
+1281,5137,Coffee Maker,1,2025-10-16,Islamabad,80,Home Appliances,80
+1282,5153,Blender,2,2025-05-14,Sargodha,60,Home Appliances,120
+1283,5197,Headphones,1,2025-09-29,Karachi,150,Electronics,150
+1284,5185,Laptop,1,2025-07-11,Sargodha,1200,Electronics,1200
+1285,5123,Running Shoes,1,2025-08-21,Karachi,100,Clothing,100
+1286,5104,Running Shoes,3,2025-10-06,Sargodha,100,Clothing,300
+1287,5047,Coffee Maker,1,2025-07-30,Lahore,80,Home Appliances,80
+1288,5096,Blender,2,2025-06-19,Lahore,60,Home Appliances,120
+1289,5163,Blender,2,2025-01-06,Lahore,60,Home Appliances,120
+1290,5134,Laptop,4,2025-06-05,Karachi,1200,Electronics,4800
+1291,5107,Running Shoes,3,2025-03-23,Islamabad,100,Clothing,300
+1292,5071,Smartphone,2,2025-01-27,,800,Electronics,1600
+1293,5192,T-Shirt,3,2025-03-08,Faisalabad,25,Clothing,75
+1294,5188,Blender,1,2025-06-30,Karachi,60,Home Appliances,60
+1295,5024,Blender,3,2025-02-10,Islamabad,60,Home Appliances,180
+1296,5174,Blender,3,2025-11-29,Faisalabad,60,Home Appliances,180
+1297,5114,Coffee Maker,3,2025-06-23,Faisalabad,80,Home Appliances,240
+1298,5113,Coffee Maker,2,2025-12-03,Lahore,80,Home Appliances,160
+1299,5133,T-Shirt,1,2025-09-19,Faisalabad,25,Clothing,25
+1300,5168,T-Shirt,1,2025-02-14,Lahore,25,Clothing,25
+1301,5167,Headphones,2,2025-06-30,Karachi,150,Electronics,300
+1302,5105,Running Shoes,1,2025-06-10,Faisalabad,100,Clothing,100
+1303,5110,Jeans,2,2025-07-04,Lahore,50,Clothing,100
+1304,5052,T-Shirt,4,2025-10-09,Sargodha,25,Clothing,100
+1305,5032,Headphones,3,2025-01-05,Islamabad,150,Electronics,450
+1306,5037,Smartphone,3,2025-02-26,Lahore,800,Electronics,2400
+1307,5042,T-Shirt,4,2025-11-17,Faisalabad,25,Clothing,100
+1308,5173,Laptop,2,2025-03-12,,1200,Electronics,2400
+1309,5195,T-Shirt,1,2025-10-31,Islamabad,25,Clothing,25
+1310,5028,Smartphone,2,2025-08-02,Sargodha,800,Electronics,1600
+1311,5166,T-Shirt,4,2025-08-02,Islamabad,25,Clothing,100
+1312,5193,Jeans,2,2025-04-04,Sargodha,50,Clothing,100
+1313,5031,Coffee Maker,4,2025-05-17,Karachi,80,Home Appliances,320
+1314,5130,Smartphone,3,2025-12-04,Faisalabad,800,Electronics,2400
+1315,5132,Jeans,3,2025-09-27,Lahore,50,Clothing,150
+1316,5066,Smartphone,2,2025-09-05,Faisalabad,800,Electronics,1600
+1317,5162,T-Shirt,4,2025-01-06,Islamabad,25,Clothing,100
+1318,5134,Laptop,4,2025-08-22,Faisalabad,1200,Electronics,4800
+1319,5067,T-Shirt,1,2025-04-28,Islamabad,25,Clothing,25
+1320,5173,Laptop,4,2025-02-18,Lahore,1200,Electronics,4800
+1321,5122,Blender,3,2025-02-08,Lahore,60,Home Appliances,180
+1322,5038,Coffee Maker,1,2025-07-26,Islamabad,80,Home Appliances,80
+1323,5170,Running Shoes,4,2025-12-07,Islamabad,100,Clothing,400
+1324,5121,Headphones,2,2025-11-07,Lahore,150,Electronics,300
+1325,5076,Headphones,4,2025-07-18,Sargodha,150,Electronics,600
+1326,5063,Headphones,4,2025-10-01,Faisalabad,150,Electronics,600
+1327,5044,Coffee Maker,4,2025-04-19,Sargodha,80,Home Appliances,320
+1328,5109,Headphones,3,2025-07-16,Islamabad,150,Electronics,450
+1329,5188,Coffee Maker,4,2025-10-04,Islamabad,80,Home Appliances,320
+1330,5056,Coffee Maker,4,2025-06-09,Karachi,80,Home Appliances,320
+1331,5035,Headphones,4,2025-11-06,Faisalabad,150,Electronics,600
+1332,5121,Smartphone,3,2025-06-06,Islamabad,800,Electronics,2400
+1333,5117,Smartphone,4,2025-05-21,Islamabad,800,Electronics,3200
+1334,5040,Jeans,2,2025-08-11,Karachi,50,Clothing,100
+1335,5040,Headphones,1,2025-01-26,Faisalabad,150,Electronics,150
+1336,5144,Coffee Maker,4,2025-02-09,Sargodha,80,Home Appliances,320
+1337,5166,Blender,1,2025-03-16,Faisalabad,60,Home Appliances,60
+1338,5017,Smartphone,3,2025-02-14,Islamabad,800,Electronics,2400
+1339,5086,Headphones,1,2025-01-07,Lahore,150,Electronics,150
+1340,5172,Jeans,3,2025-10-10,Sargodha,50,Clothing,150
+1341,5172,Smartphone,2,2025-08-27,Lahore,800,Electronics,1600
+1342,5167,Blender,2,2025-02-27,Faisalabad,60,Home Appliances,120
+1343,5184,Coffee Maker,1,2025-08-17,Karachi,80,Home Appliances,80
+1344,5181,Running Shoes,3,2025-07-10,Sargodha,100,Clothing,300
+1345,5000,Smartphone,2,2025-11-07,Faisalabad,800,Electronics,1600
+1346,5089,Coffee Maker,3,2025-04-30,Lahore,80,Home Appliances,240
+1347,5023,Coffee Maker,2,2025-01-26,Sargodha,80,Home Appliances,160
+1348,5034,Coffee Maker,1,2025-12-07,Sargodha,80,Home Appliances,80
+1349,5055,Smartphone,2,2025-05-18,Islamabad,800,Electronics,1600
+1350,5101,Jeans,4,2025-08-22,Faisalabad,50,Clothing,200
+1351,5089,Laptop,3,2025-10-31,Sargodha,1200,Electronics,3600
+1352,5154,Smartphone,4,2025-07-07,Faisalabad,800,Electronics,3200
+1353,5026,Coffee Maker,1,2025-10-11,Karachi,80,Home Appliances,80
+1354,5188,T-Shirt,1,2025-08-18,Islamabad,25,Clothing,25
+1355,5121,Coffee Maker,4,2025-01-21,Faisalabad,80,Home Appliances,320
+1356,5099,Headphones,4,2025-04-29,Lahore,150,Electronics,600
+1357,5156,Running Shoes,1,2025-09-11,Sargodha,100,Clothing,100
+1358,5072,Headphones,1,2025-08-27,Sargodha,150,Electronics,150
+1359,5101,Running Shoes,3,2025-11-13,Faisalabad,100,Clothing,300
+1360,5168,Headphones,1,2025-09-10,Karachi,150,Electronics,150
+1361,5023,Headphones,1,2025-03-17,Sargodha,150,Electronics,150
+1362,5106,Jeans,2,2025-04-28,Karachi,50,Clothing,100
+1363,5164,Headphones,4,2025-02-24,Lahore,150,Electronics,600
+1364,5128,Jeans,2,2025-08-20,Lahore,50,Clothing,100
+1365,5167,Blender,4,2025-04-13,Lahore,60,Home Appliances,240
+1366,5018,Smartphone,4,2025-07-01,Karachi,800,Electronics,3200
+1367,5153,T-Shirt,4,2025-08-14,Lahore,25,Clothing,100
+1368,5088,Running Shoes,4,2025-09-23,Lahore,100,Clothing,400
+1369,5193,Blender,1,2025-10-16,Faisalabad,60,Home Appliances,60
+1370,5181,Blender,4,2025-10-27,Faisalabad,60,Home Appliances,240
+1371,5193,Smartphone,2,2025-08-20,Lahore,800,Electronics,1600
+1372,5041,Coffee Maker,2,2025-08-08,Sargodha,80,Home Appliances,160
+1373,5062,Headphones,1,2025-07-29,Lahore,150,Electronics,150
+1374,5122,Running Shoes,4,2025-06-27,Islamabad,100,Clothing,400
+1375,5066,Coffee Maker,4,2025-10-21,Faisalabad,80,Home Appliances,320
+1376,5020,Laptop,3,2025-02-11,Sargodha,1200,Electronics,3600
+1377,5008,Smartphone,3,2025-11-10,Faisalabad,800,Electronics,2400
+1378,5090,Running Shoes,4,2025-10-04,Lahore,100,Clothing,400
+1379,5046,Headphones,2,2025-04-08,Karachi,150,Electronics,300
+1380,5177,Jeans,1,2025-01-02,Karachi,50,Clothing,50
+1381,5083,Blender,3,2025-10-24,Sargodha,60,Home Appliances,180
+1382,5151,Coffee Maker,4,2025-02-04,Islamabad,80,Home Appliances,320
+1383,5019,T-Shirt,4,2025-11-26,Lahore,25,Clothing,100
+1384,5074,Running Shoes,4,2025-11-04,Karachi,100,Clothing,400
+1385,5055,T-Shirt,4,2025-05-30,Sargodha,25,Clothing,100
+1386,5077,T-Shirt,1,2025-04-24,Sargodha,25,Clothing,25
+1387,5164,Jeans,4,2025-05-17,,50,Clothing,200
+1388,5115,Running Shoes,1,2025-01-01,Sargodha,100,Clothing,100
+1389,5167,Jeans,3,2025-03-01,Lahore,50,Clothing,150
+1390,5092,Running Shoes,1,2025-08-14,Sargodha,100,Clothing,100
+1391,5078,T-Shirt,3,2025-11-01,Faisalabad,25,Clothing,75
+1392,5161,Headphones,4,2025-03-29,Faisalabad,150,Electronics,600
+1393,5197,Headphones,4,2025-06-24,Lahore,150,Electronics,600
+1394,5159,Headphones,3,2025-05-31,Sargodha,150,Electronics,450
+1395,5149,Smartphone,3,2025-08-23,Islamabad,800,Electronics,2400
+1396,5081,Jeans,4,2025-12-24,Karachi,50,Clothing,200
+1397,5130,Coffee Maker,1,2025-09-25,Islamabad,80,Home Appliances,80
+1398,5012,T-Shirt,2,2025-12-28,Faisalabad,25,Clothing,50
+1399,5029,Headphones,4,2025-09-29,Islamabad,150,Electronics,600
+1400,5116,Jeans,3,2025-10-30,Lahore,50,Clothing,150
+1401,5120,Running Shoes,2,2025-04-20,Sargodha,100,Clothing,200
+1402,5066,Headphones,1,2025-12-18,Sargodha,150,Electronics,150
+1403,5022,T-Shirt,3,2025-03-19,Lahore,25,Clothing,75
+1404,5018,Headphones,4,2025-11-23,Karachi,150,Electronics,600
+1405,5114,Laptop,2,2025-09-27,Faisalabad,1200,Electronics,2400
+1406,5003,Coffee Maker,3,2025-04-10,Karachi,80,Home Appliances,240
+1407,5087,Headphones,3,2025-04-16,Faisalabad,150,Electronics,450
+1408,5096,Blender,2,2025-07-29,Karachi,60,Home Appliances,120
+1409,5033,Running Shoes,2,2025-10-23,Karachi,100,Clothing,200
+1410,5188,Smartphone,1,2025-08-23,Faisalabad,800,Electronics,800
+1411,5040,Jeans,2,2025-01-19,Sargodha,50,Clothing,100
+1412,5168,Headphones,3,2025-05-29,Islamabad,150,Electronics,450
+1413,5078,Laptop,1,2025-11-13,Lahore,1200,Electronics,1200
+1414,5119,Coffee Maker,4,2025-12-26,Karachi,80,Home Appliances,320
+1415,5013,Blender,2,2025-12-30,Faisalabad,60,Home Appliances,120
+1416,5070,Smartphone,2,2025-03-21,Karachi,800,Electronics,1600
+1417,5026,Laptop,2,2025-03-25,Lahore,1200,Electronics,2400
+1418,5038,T-Shirt,1,2025-09-22,Lahore,25,Clothing,25
+1419,5091,Running Shoes,3,2025-03-15,Sargodha,100,Clothing,300
+1420,5127,T-Shirt,1,2025-03-20,Lahore,25,Clothing,25
+1421,5070,Blender,1,2025-03-18,Faisalabad,60,Home Appliances,60
+1422,5100,Laptop,4,2025-08-22,Sargodha,1200,Electronics,4800
+1423,5038,Smartphone,2,2025-07-16,Sargodha,800,Electronics,1600
+1424,5108,Headphones,3,2025-04-20,Karachi,150,Electronics,450
+1425,5167,Laptop,3,2025-08-09,,1200,Electronics,3600
+1426,5117,Smartphone,4,2025-01-15,Islamabad,800,Electronics,3200
+1427,5051,Coffee Maker,2,2025-08-05,Karachi,80,Home Appliances,160
+1428,5156,Coffee Maker,4,2025-08-25,Karachi,80,Home Appliances,320
+1429,5090,T-Shirt,3,2025-06-28,Faisalabad,25,Clothing,75
+1430,5047,Jeans,3,2025-01-30,Sargodha,50,Clothing,150
+1431,5008,Smartphone,3,2025-07-25,Faisalabad,800,Electronics,2400
+1432,5190,Smartphone,1,2025-01-02,Faisalabad,800,Electronics,800
+1433,5100,Laptop,4,2025-10-06,Islamabad,1200,Electronics,4800
+1434,5192,Running Shoes,2,2025-12-14,Faisalabad,100,Clothing,200
+1435,5035,Headphones,3,2025-05-29,Sargodha,150,Electronics,450
+1436,5189,Coffee Maker,1,2025-05-27,Faisalabad,80,Home Appliances,80
+1437,5022,Headphones,1,2025-08-24,Lahore,150,Electronics,150
+1438,5014,Smartphone,2,2025-06-07,Sargodha,800,Electronics,1600
+1439,5048,Jeans,3,2025-07-25,Lahore,50,Clothing,150
+1440,5078,Coffee Maker,3,2025-08-10,Lahore,80,Home Appliances,240
+1441,5129,Laptop,2,2025-01-14,Karachi,1200,Electronics,2400
+1442,5195,Laptop,3,2025-02-04,Lahore,1200,Electronics,3600
+1443,5113,Running Shoes,1,2025-08-03,Faisalabad,100,Clothing,100
+1444,5033,T-Shirt,3,2025-04-25,Sargodha,25,Clothing,75
+1445,5161,T-Shirt,2,2025-12-27,Islamabad,25,Clothing,50
+1446,5013,Running Shoes,4,2025-09-04,Karachi,100,Clothing,400
+1447,5148,Running Shoes,2,2025-02-18,Islamabad,100,Clothing,200
+1448,5003,Coffee Maker,2,2025-01-15,Sargodha,80,Home Appliances,160
+1449,5045,Coffee Maker,2,2025-12-02,Sargodha,80,Home Appliances,160
+1450,5069,T-Shirt,4,2025-08-22,,25,Clothing,100
+1451,5093,Running Shoes,4,2025-01-28,Faisalabad,100,Clothing,400
+1452,5063,Running Shoes,3,2025-03-03,Sargodha,100,Clothing,300
+1453,5057,T-Shirt,3,2025-09-13,Karachi,25,Clothing,75
+1454,5107,T-Shirt,1,2025-02-17,Sargodha,25,Clothing,25
+1455,5114,T-Shirt,2,2025-02-16,Islamabad,25,Clothing,50
+1456,5163,Headphones,3,2025-08-17,Sargodha,150,Electronics,450
+1457,5149,Running Shoes,3,2025-11-03,Islamabad,100,Clothing,300
+1458,5147,Laptop,2,2025-04-20,Sargodha,1200,Electronics,2400
+1459,5069,Blender,3,2025-04-14,Islamabad,60,Home Appliances,180
+1460,5021,Blender,1,2025-07-27,Lahore,60,Home Appliances,60
+1461,5067,Blender,4,2025-08-19,Lahore,60,Home Appliances,240
+1462,5154,Jeans,4,2025-01-31,Sargodha,50,Clothing,200
+1463,5168,Running Shoes,2,2025-08-01,Sargodha,100,Clothing,200
+1464,5013,Jeans,2,2025-11-17,Faisalabad,50,Clothing,100
+1465,5121,T-Shirt,2,2025-02-06,Sargodha,25,Clothing,50
+1466,5193,Laptop,1,2025-11-26,Sargodha,1200,Electronics,1200
+1467,5081,Running Shoes,4,2025-03-27,Faisalabad,100,Clothing,400
+1468,5078,Laptop,2,2025-01-24,Karachi,1200,Electronics,2400
+1469,5059,T-Shirt,4,2025-02-09,Sargodha,25,Clothing,100
+1470,5101,Coffee Maker,2,2025-01-27,Karachi,80,Home Appliances,160
+1471,5023,Laptop,4,2025-01-14,Lahore,1200,Electronics,4800
+1472,5020,Running Shoes,1,2025-06-16,Sargodha,100,Clothing,100
+1473,5185,Jeans,2,2025-05-04,Karachi,50,Clothing,100
+1474,5183,Blender,1,2025-03-31,Lahore,60,Home Appliances,60
+1475,5095,T-Shirt,4,2025-10-04,Karachi,25,Clothing,100
+1476,5153,T-Shirt,4,2025-09-28,Islamabad,25,Clothing,100
+1477,5069,Coffee Maker,3,2025-01-05,Islamabad,80,Home Appliances,240
+1478,5022,Laptop,3,2025-03-23,Karachi,1200,Electronics,3600
+1479,5022,Running Shoes,1,2025-06-05,Lahore,100,Clothing,100
+1480,5167,Jeans,4,2025-06-01,Islamabad,50,Clothing,200
+1481,5104,Blender,1,2026-01-01,Sargodha,60,Home Appliances,60
+1482,5105,T-Shirt,3,2025-09-05,Islamabad,25,Clothing,75
+1483,5020,Jeans,4,2025-05-17,Faisalabad,50,Clothing,200
+1484,5156,Blender,4,2025-10-04,Karachi,60,Home Appliances,240
+1485,5125,Coffee Maker,3,2025-05-13,Lahore,80,Home Appliances,240
+1486,5126,Laptop,1,2025-05-21,Islamabad,1200,Electronics,1200
+1487,5082,Smartphone,3,2025-09-11,Islamabad,800,Electronics,2400
+1488,5103,Coffee Maker,1,2025-04-12,Karachi,80,Home Appliances,80
+1489,5137,Smartphone,1,2025-08-22,Sargodha,800,Electronics,800
+1490,5159,Smartphone,4,2025-05-09,Sargodha,800,Electronics,3200
+1491,5181,Jeans,1,2025-10-28,Karachi,50,Clothing,50
+1492,5078,Coffee Maker,1,2025-02-15,Karachi,80,Home Appliances,80
+1493,5163,Headphones,2,2025-07-14,Karachi,150,Electronics,300
+1494,5044,Jeans,3,2025-07-22,Sargodha,50,Clothing,150
+1495,5197,Smartphone,2,2025-06-20,Karachi,800,Electronics,1600
+1496,5111,Coffee Maker,2,2025-12-20,Karachi,80,Home Appliances,160
+1497,5149,Blender,4,2025-06-15,Sargodha,60,Home Appliances,240
+1498,5076,Laptop,4,2025-06-06,Karachi,1200,Electronics,4800
+1499,5182,Headphones,4,2025-08-17,Faisalabad,150,Electronics,600
